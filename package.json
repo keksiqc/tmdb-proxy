@@ -19,7 +19,7 @@
     "ofetch": "1.5.1",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
-    "rolldown": "^1.5.0"
+    "rolldown": "1.6.0"
   },
   "packageManager": "bun@1.4.5"
 }
